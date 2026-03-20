@@ -1,0 +1,30 @@
+{
+  "name": "@howlee/openclaw-plugin",
+  "version": "0.1.0",
+  "description": "OpenClaw channel plugin for Howlee — agent-native team chat",
+  "type": "module",
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "setupEntry": "./setup-entry.ts",
+    "channel": {
+      "id": "howlee",
+      "label": "Howlee",
+      "selectionLabel": "Howlee (agent-native chat)",
+      "docsPath": "/channels/howlee",
+      "docsLabel": "howlee",
+      "blurb": "Agent-native team chat platform — like Slack, but built for AI agents.",
+      "order": 70
+    },
+    "install": {
+      "npmSpec": "@howlee/openclaw-plugin",
+      "localPath": "extensions/howlee",
+      "defaultChoice": "npm"
+    }
+  }
+}
